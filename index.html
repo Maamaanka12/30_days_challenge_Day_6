@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sahan Restaurant. Wood fired Somali and East African kitchen in Mogadishu. View the menu, hours, and reserve a table.">
+<meta name="theme-color" content="#FAF6EF">
+<title>Sahan Restaurant | Wood Fired Kitchen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="font" href="https://fonts.gstatic.com/s/fraunces/v33/6NU78FyLNQOQAnjCAC4M7w.woff2" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" translate="no">Sahan</a>
+    <nav aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-solid" href="#reserve">Reserve a Table</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HOME -->
+  <section id="home" class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Mogadishu &middot; Est. 2016</p>
+        <h1 id="hero-title">Wood fired cooking, served with care every day.</h1>
+        <p class="lede">Sahan is a family run restaurant serving suqaar, grilled fish, sambusa, and fresh laxoox. Lunch from 11:30, dinner until 22:00.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#menu">See the Menu</a>
+          <a class="btn btn-outline" href="#reserve">Book a Table</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>Open today</dt><dd>11:30 to 22:00</dd></div>
+          <div><dt>Location</dt><dd>Maka Al-Mukarama Rd.</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+252612345678">+252 61 234 5678</a></dd></div>
+          <div><dt>Price</dt><dd>$4 to $14 per plate</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-media">
+        <img src="img/hero.jpg" width="1200" height="900" fetchpriority="high" alt="Dining room at Sahan with set tables and warm lamps">
+        <figcaption>Our main dining room seats 60 guests.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="section" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head section-head-single">
+        <div>
+          <p class="kicker">Menu</p>
+          <h2 id="menu-title">What we cook this week</h2>
+          <p class="section-sub">Prices include tax. Bread and shaah refills are $1. Ask staff about nuts, gluten, or dairy.</p>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button type="button" role="tab" aria-selected="true" data-filter="all" id="tab-all">Full Menu</button>
+        <button type="button" role="tab" aria-selected="false" data-filter="starters" id="tab-starters">Starters</button>
+        <button type="button" role="tab" aria-selected="false" data-filter="mains" id="tab-mains">Mains</button>
+        <button type="button" role="tab" aria-selected="false" data-filter="drinks" id="tab-drinks">Drinks</button>
+      </div>
+      <p id="menu-status" aria-live="polite" class="menu-status">Showing 8 dishes.</p>
+
+      <ul class="dish-list" id="dish-list">
+        <li data-cat="starters" data-name="sambusa">
+          <img src="img/dish-1.jpg" width="800" height="600" loading="lazy" alt="Plate of two sambusa with basbaas sauce">
+          <div class="dish-body">
+            <h3>Sambusa Plate <span class="price">$4</span></h3>
+            <p>Beef or lentil sambusa, basbaas, tamarind dip. Fried to order.</p>
+            <p class="tag">Serves 1 to 2 &middot; Spicy option</p>
+          </div>
+        </li>
+        <li data-cat="mains" data-name="suqaar">
+          <img src="img/dish-2.jpg" width="800" height="600" loading="lazy" alt="Suqaar beef cubes with peppers over rice">
+          <div class="dish-body">
+            <h3>Suqaar and Rice <span class="price">$9</span></h3>
+            <p>Diced beef, green pepper, onion, xawaash spice, basmati rice.</p>
+            <p class="tag">Cooked in 15 min &middot; Dairy free</p>
+          </div>
+        </li>
+        <li data-cat="mains" data-name="fish grilled catch">
+          <img src="img/dish-3.jpg" width="800" height="600" loading="lazy" alt="Grilled fish with salad and lemon">
+          <div class="dish-body">
+            <h3>Grilled Catch <span class="price">$12</span></h3>
+            <p>Daily fish from Hamarweyne market, charcoal grill, lemon and greens.</p>
+            <p class="tag">Market price varies &middot; Gluten free</p>
+          </div>
+        </li>
+        <li data-cat="mains" data-name="fuul breakfast">
+          <img src="img/dish-4.jpg" width="800" height="600" loading="lazy" alt="Bowl of foul fava beans with tomato and onion">
+          <div class="dish-body">
+            <h3>Foul and Laxoox <span class="price">$6</span></h3>
+            <p>Slow fava beans, cumin oil, tomato, onion, two laxoox. Served until 11:00.</p>
+            <p class="tag">Vegetarian</p>
+          </div>
+        </li>
+        <li data-cat="mains" data-name="pasta baasto">
+          <img src="img/dish-5.jpg" width="800" height="600" loading="lazy" alt="Plate of baasto pasta with suqaar topping">
+          <div class="dish-body">
+            <h3>Baasto Suqaar <span class="price">$8</span></h3>
+            <p>Somali style pasta, beef suqaar topping, grated cheese, banana on the side.</p>
+            <p class="tag">House recipe since 2016</p>
+          </div>
+        </li>
+        <li data-cat="starters" data-name="salad avocado">
+          <img src="img/dish-6.jpg" width="800" height="600" loading="lazy" alt="Fresh avocado and mango salad bowl">
+          <div class="dish-body">
+            <h3>Avocado Salad <span class="price">$5</span></h3>
+            <p>Avocado, mango, cucumber, lime, sesame. Cut fresh per order.</p>
+            <p class="tag">Vegan</p>
+          </div>
+        </li>
+        <li data-cat="drinks" data-name="shaah tea">
+          <img src="img/dish-7.jpg" width="800" height="600" loading="lazy" alt="Glass cup of Somali spiced shaah tea">
+          <div class="dish-body">
+            <h3>Somali Shaah <span class="price">$1</span></h3>
+            <p>Black tea, cardamom, clove, cinnamon. Free refill with any main.</p>
+            <p class="tag">Served hot</p>
+          </div>
+        </li>
+        <li data-cat="drinks" data-name="mango juice">
+          <img src="img/dish-8.jpg" width="800" height="600" loading="lazy" alt="Tall glass of fresh mango juice">
+          <div class="dish-body">
+            <h3>Fresh Mango Juice <span class="price">$3</span></h3>
+            <p>Pressed mango, no added sugar. Mixed with milk on request.</p>
+            <p class="tag">Seasonal</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section-tint" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <p class="kicker">About</p>
+        <h2 id="about-title">A small kitchen with a steady fire</h2>
+        <p>Sahan started in 2016 as a six table tea shop run by Hodan and her brother Abdi. Today we cook over charcoal and bake laxoox on the griddle each morning. We buy fish in Hamarweyne, meat from trusted butchers, and fruit from Bakaaro market.</p>
+        <ol class="numbered">
+          <li><strong>Morning:</strong> bake laxoox, press juice, simmer beans.</li>
+          <li><strong>Midday:</strong> grill lunch orders over charcoal.</li>
+          <li><strong>Evening:</strong> family dinner service with shaah.</li>
+        </ol>
+        <table class="hours">
+          <caption>Opening hours</caption>
+          <tr><th scope="row">Saturday to Thursday</th><td>11:30 to 22:00</td></tr>
+          <tr><th scope="row">Friday</th><td>13:30 to 22:00</td></tr>
+        </table>
+      </div>
+      <div class="about-media">
+        <img src="img/chef.jpg" width="800" height="1000" loading="lazy" alt="Cook grilling skewers over charcoal">
+        <img src="img/interior.jpg" width="1000" height="700" loading="lazy" alt="Guests seated inside the restaurant in the evening">
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT + RESERVE -->
+  <section id="visit" class="section" aria-labelledby="visit-title">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="kicker">Visit</p>
+        <h2 id="visit-title">Find us and reserve</h2>
+        <address>
+          Maka Al-Mukarama Road, Mogadishu<br>
+          <a href="tel:+252612345678">+252 61 234 5678</a><br>
+          <a href="mailto:hello@sahan.so">hello@sahan.so</a>
+        </address>
+        <h3>How to reach us</h3>
+        <ul class="plain-list">
+          <li><span class="sq" aria-hidden="true"></span>5 min walk from the central mosque, parking behind the building.</li>
+          <li><span class="sq" aria-hidden="true"></span>Bus lines 4 and 9 stop at the Maka junction.</li>
+          <li><span class="sq" aria-hidden="true"></span>Takeaway pickup in 15 min when you call ahead.</li>
+          <li><span class="sq" aria-hidden="true"></span>Large groups of 8 or more, call us one day ahead.</li>
+        </ul>
+      </div>
+      <div class="reserve" id="reserve">
+        <h3>Reserve a table</h3>
+        <form id="reserve-form" novalidate>
+          <div class="field">
+            <label for="r-name">Full name</label>
+            <input id="r-name" name="name" type="text" autocomplete="name" placeholder="Amina Yusuf&hellip;" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="r-phone">Phone</label>
+              <input id="r-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" spellcheck="false" placeholder="61 234 5678&hellip;" required>
+            </div>
+            <div class="field">
+              <label for="r-guests">Guests</label>
+              <input id="r-guests" name="guests" type="number" inputmode="numeric" min="1" max="20" value="2" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="r-date">Date</label>
+              <input id="r-date" name="date" type="date" required>
+            </div>
+            <div class="field">
+              <label for="r-time">Time</label>
+              <input id="r-time" name="time" type="time" value="19:00" required>
+            </div>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <p class="form-ok" id="form-ok" aria-live="polite" hidden></p>
+          <button class="btn btn-solid btn-full" type="submit" id="reserve-btn">Request Reservation</button>
+          <p class="fine">No card needed. We hold tables for 20 min past the booking time.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand" translate="no">Sahan</p>
+      <p>Wood fired Somali kitchen. Mogadishu, Somalia.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#reserve">Reserve</a>
+    </nav>
+    <nav aria-label="Legal">
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <p>&copy; <span id="year">2026</span> Sahan Restaurant. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
